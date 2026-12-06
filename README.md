@@ -1,0 +1,3 @@
+# Engineering Universe V14
+Run `python -m http.server 8000 --bind 127.0.0.1` and open http://127.0.0.1:8000/.
+V14 removes the duplicate room experience, adds a three-paragraph recruiter About section and disables proximity lighting and illuminated facade materials in sunny weather. Existing project exhibits remain in the building panels. Optional Gemini: set GEMINI_API_KEY and run python server.py instead; local guide works without it. Public deployment requires appropriate soundtrack rights and a secured backend for AI. Project demos use illustrative scenarios, not live model inference or raw Pronto data. External status may be unavailable due to CORS/network restrictions.
